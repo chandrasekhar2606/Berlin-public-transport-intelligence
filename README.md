@@ -102,3 +102,19 @@ Core implementation and machine learning development completed.
 
 Developed for academic research and portfolio demonstration.
 
+
+## Project Visualizations
+
+### Scheduled Service Analysis
+![Scheduled Service](visualizations/01_scheduled_service.png)
+
+### Forecasting Model Comparison
+![Forecast Comparison](visualizations/02_forecast_comparison.png)
+
+### Stop-Level Risk Analysis
+![Stop Risk](visualizations/03_stop_risk.png)
+
+### Route-Level Crowding Analysis
+![Route Crowding](visualizations/04_route_crowding.png)
+
+
