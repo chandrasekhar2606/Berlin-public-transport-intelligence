@@ -1,0 +1,14 @@
+Deliverable,Status,Size_MB
+scheduled_service_by_year.csv,AVAILABLE,0.0
+processed_trips_all_years.csv,AVAILABLE,60.69
+daily_scheduled_service_panel.csv,AVAILABLE,0.02
+stop_service_intensity_risk_proxy.csv,AVAILABLE,1.31
+forecast_model_comparison.csv,AVAILABLE,0.0
+best_forecasting_model.csv,AVAILABLE,0.0
+final_forecasting_evaluation_report.csv,AVAILABLE,0.0
+vbb_realtime_delay_snapshot.csv,AVAILABLE,14.79
+final_realtime_delay_summary.csv,AVAILABLE,0.0
+stop_level_service_intensity_index.csv,AVAILABLE,1.9
+gtfs_vbb_stop_matching_audit.csv,AVAILABLE,0.0
+cleaned_passenger_data/cleaned_vbb_occupancy.csv,AVAILABLE,204.66
+cleaned_passenger_data/route_crowding_ranking.csv,AVAILABLE,0.0

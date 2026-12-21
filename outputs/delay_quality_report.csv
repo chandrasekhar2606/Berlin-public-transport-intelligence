@@ -1,0 +1,3 @@
+Metric,Available_Values,Missing_Values,Early,On_Time,Delayed,Over_5_Minutes_Late,Over_30_Minutes_Absolute,Median,Mean,P95,P99,Maximum,Minimum
+Arrival_Delay_Seconds,69460,130397,6398,40928,22134,2891,288,0.0,57.309257126403686,300.0,720.0,7585.0,-6660.0
+Departure_Delay_Seconds,76250,123607,5857,44764,25629,3217,296,0.0,59.745783606557374,300.0,720.0,7669.0,-6480.0

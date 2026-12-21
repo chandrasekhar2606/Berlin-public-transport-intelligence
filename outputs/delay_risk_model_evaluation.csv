@@ -1,0 +1,8 @@
+Metric,Value
+Accuracy,0.8730007414468807
+Precision,0.17217391304347826
+Recall,0.4449438202247191
+F1 Score,0.2482758620689655
+Training Rows,57368.0
+Testing Rows,18882.0
+Severe Delay Threshold (seconds),300.0
